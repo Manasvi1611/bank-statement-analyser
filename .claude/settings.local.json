@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p app/routers app/services app/models app/db dashboard tests && ls -R)",
+      "Bash(pip install *)",
+      "Bash(pip index *)",
+      "Bash(pip list *)"
+    ],
+    "additionalDirectories": [
+      "/Users/manaswigautam/projects/bank-statement-analyser/app"
+    ]
+  }
+}
